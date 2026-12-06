@@ -2,6 +2,13 @@
 
 Clinical PharmD graduate from Alamein International University (Class of 2026, CGPA 3.69/4.00), currently completing the mandatory 6th-year clinical internship (2026-2027) in Alexandria, Egypt. I work on clinical pharmacovigilance, marine natural-product discovery, machine-learning risk prediction in oncology, and genomics data analysis.
 
+## Open-source research software
+
+| Package | Scope and capabilities | Archive and license |
+| :--- | :--- | :--- |
+| **[dili-rvalue-calc](https://github.com/abdelrahmaneissawy1-ux/dili-rvalue-calc)** | Zero-dependency Python library and CLI for DILI phenotyping (`R` and `nR`), FDA vs. Spanish Registry Hy's Law screening, KDIGO AKI staging, 2021 CKD-EPI / Cockcroft-Gault renal dosing equations, and inpatient regimen toxicity burden | MIT · [DOI: 10.5281/zenodo.24881932](https://doi.org/10.5281/zenodo.24881932) |
+| **[prisma-ris-dedup](https://github.com/abdelrahmaneissawy1-ux/prisma-ris-dedup)** | Multi-database systematic review citation parser (`.nbib`, `.ris`, `.csv`) across PubMed, Scopus, Embase, and Cochrane with 4-stage guarded deduplication, Golden Record metadata synthesis, Rayyan export, and PRISMA 2020 reporting | MIT · [DOI: 10.5281/zenodo.24899311](https://doi.org/10.5281/zenodo.24899311) |
+
 ## Publications and active research
 
 | Work | Focus and methods | Status |
@@ -16,8 +23,8 @@ Clinical PharmD graduate from Alamein International University (Class of 2026, C
 
 | Area | Tools and methods |
 | :--- | :--- |
-| **Bioinformatics and data analysis** | Linux, Bash scripting, R, 16S rRNA sequence analysis, *in silico* molecular docking, statistical hypothesis testing, K-Means clustering |
-| **Evidence synthesis and pharmacovigilance** | Systematic review and meta-analysis pipelines, PubMed, Scopus, Embase, Cochrane, RIS/CSV reference processing, Rayyan, bibliometric analysis |
+| **Bioinformatics and data analysis** | Linux, Bash scripting, R, Python, 16S rRNA sequence analysis, *in silico* molecular docking, statistical hypothesis testing, K-Means clustering |
+| **Evidence synthesis and pharmacovigilance** | Systematic review and meta-analysis pipelines, PubMed, Scopus, Embase, Cochrane, RIS/CSV/NBIB reference processing, Rayyan, bibliometric analysis |
 | **Wet lab and pharmaceutical analysis** | RP-HPLC, UV NanoDrop spectrophotometry, TLC, bacterial culturing and biochemical profiling, organic synthesis |
 | **Clinical pharmacy** | Medication safety, drug-drug interaction screening, antimicrobial stewardship, oncology supportive care |
 
