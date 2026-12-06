@@ -2,6 +2,8 @@
 
 Clinical PharmD graduate from Alamein International University (Class of 2026, CGPA 3.69/4.00), currently completing the mandatory 6th-year clinical internship (2026-2027) in Alexandria, Egypt. I work on clinical pharmacovigilance, marine natural-product discovery, machine-learning risk prediction in oncology, and genomics data analysis.
 
+**ORCID:** [0009-0001-5196-8412](https://orcid.org/0009-0001-5196-8412)
+
 ## Open-source research software
 
 | Package | Scope and capabilities | Archive and license |
