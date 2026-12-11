@@ -13,4 +13,4 @@ Clinical PharmD graduate from Alamein International University (Class of 2026, C
 
 ## Contact
 
-[Academic Website](https://abdelrahmaneissawy1-ux.github.io/)
+[Academic Website](https://abdelrahmaneissawy.me/)
