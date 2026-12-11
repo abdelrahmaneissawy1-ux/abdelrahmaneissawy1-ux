@@ -10,3 +10,7 @@ Clinical PharmD graduate from Alamein International University (Class of 2026, C
 | :--- | :--- | :--- |
 | **[dili-rvalue-calc](https://github.com/abdelrahmaneissawy1-ux/dili-rvalue-calc)** | Zero-dependency Python library and CLI for DILI phenotyping (`R` and `nR`), FDA vs. Spanish Registry Hy's Law screening, KDIGO AKI staging, 2021 CKD-EPI / Cockcroft-Gault renal dosing equations, and inpatient regimen toxicity burden | MIT · [DOI: 10.5281/zenodo.24881932](https://doi.org/10.5281/zenodo.24881932) · [Web App](https://abdelrahmaneissawy1-ux.github.io/dili-rvalue-calc/) |
 | **[prisma-ris-dedup](https://github.com/abdelrahmaneissawy1-ux/prisma-ris-dedup)** | Multi-database systematic review citation parser (`.nbib`, `.ris`, `.csv`) across PubMed, Scopus, Embase, and Cochrane with 4-stage guarded deduplication, Golden Record metadata synthesis, Rayyan export, and PRISMA 2020 reporting | MIT · [DOI: 10.5281/zenodo.24899311](https://doi.org/10.5281/zenodo.24899311) · [Web App](https://abdelrahmaneissawy1-ux.github.io/prisma-ris-dedup/) |
+
+## Contact
+
+[Academic Website](https://abdelrahmaneissawy1-ux.github.io/)
